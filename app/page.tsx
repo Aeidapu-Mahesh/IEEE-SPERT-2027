@@ -288,9 +288,9 @@ export default function HomePage() {
                 <div className="flex h-[68px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
                   <Image
                     src="/images/ieee-ies-logo.png"
-                    alt="IEEE Industrial Electronics Society"
-                    width={210}
-                    height={98}
+                    alt="IEEE Industrial Electronics Society — Celebrating 75 Years, 1951-2026"
+                    width={208}
+                    height={133}
                     className="max-h-full max-w-full object-contain"
                   />
                 </div>
