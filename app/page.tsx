@@ -227,7 +227,7 @@ export default function HomePage() {
                   </span>
                 </div>
 
-                <div className="flex h-[68px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
+                <div className="flex h-[85px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
                   <Image
                     src="https://i.ibb.co/ks9mhG84/guj-section-logo.png"
                     alt="IEEE Gujarat Section"
@@ -237,7 +237,7 @@ export default function HomePage() {
                   />
                 </div>
 
-                <div className="flex h-[68px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
+                <div className="flex h-[85px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
                   <Image
                     src="https://i.ibb.co/fYQ9ZvB3/Jt-Chapter-Logo.png"
                     alt="IEEE IES/PELS Joint Chapter"
@@ -248,7 +248,7 @@ export default function HomePage() {
                 </div>
 
                 <div className="flex flex-col gap-2">
-                  <div className="flex h-[68px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
+                  <div className="flex h-[85px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
                     <Image
                       src="/images/Unica_logo.svg"
                       alt="University of Cagliari"
@@ -267,7 +267,7 @@ export default function HomePage() {
                 Technically Co-Sponsored By
               </p>
               <div className="flex w-full flex-col gap-3">
-                <div className="flex h-[68px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
+                <div className="flex h-[85px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
                   <Image
                     src="https://ias.ieee.org/wp-content/uploads/2025/08/EEE-IAS-Primary-Logo-White-RGB.png"
                     alt="IEEE Industry Applications Society"
@@ -276,7 +276,7 @@ export default function HomePage() {
                     className="max-h-full max-w-full object-contain invert"
                   />
                 </div>
-                <div className="flex h-[68px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
+                <div className="flex h-[85px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
                   <Image
                     src="https://www.ieee-pels.org/wp-content/uploads/2023/12/PELS-Logo.png"
                     alt="IEEE Power Electronics Society"
@@ -285,7 +285,7 @@ export default function HomePage() {
                     className="max-h-full max-w-full object-contain"
                   />
                 </div>
-                <div className="flex h-[68px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
+                <div className="flex h-[85px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
                   <Image
                     src="/images/ieee-ies-logo.png"
                     alt="IEEE Industrial Electronics Society — Celebrating 75 Years, 1951-2026"
