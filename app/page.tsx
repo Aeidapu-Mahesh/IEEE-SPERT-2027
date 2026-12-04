@@ -266,7 +266,7 @@ export default function HomePage() {
               <p className="mt-2 text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">
                 Technically Co-Sponsored By
               </p>
-              <div className="grid w-full grid-cols-3 gap-3">
+              <div className="flex w-full flex-col gap-3">
                 <div className="flex h-[68px] items-center justify-center overflow-hidden rounded-2xl border border-white/60 bg-white/80 p-3 shadow-lg shadow-black/5 backdrop-blur-xl">
                   <Image
                     src="https://ias.ieee.org/wp-content/uploads/2025/08/EEE-IAS-Primary-Logo-White-RGB.png"
