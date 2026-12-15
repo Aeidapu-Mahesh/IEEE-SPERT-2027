@@ -122,7 +122,7 @@ export default function HomePage() {
       <Navbar />
       <div className="mt-3">
         <AnnouncementTicker
-          message="Paper submission deadline extended to 15 January 2027 — submit via the CMT portal before it closes."
+          message="Paper submission deadline extended to 15 January 2027."
           icon={Megaphone}
           bgClassName="bg-gradient-to-r from-red-600 via-rose-600 to-red-600"
           textClassName="text-white"
