@@ -120,6 +120,7 @@ const nationalAdvisoryCommitteeMembers: Member[] = [
   { name: "Prof. R. B. Jadeja", role: "Marwadi University" },
   { name: "Dr. Gopal Gajjar", role: "Hitachi Energy" },
   { name: "Dr. Vijay K. Shah", role: "ABB, Vadodara" },
+  { name: "Dr. Chinmaya K A", role: "Associate Professor, Department of Electrical Engineering, IIT BHU" },
 ]
 
 const internationalAdvisoryCommitteeMembers: Member[] = [
