@@ -23,6 +23,7 @@ import {
   FileText,
   Leaf,
   MapPin,
+  Megaphone,
   Network,
   PlugZap,
   Rocket,
@@ -120,6 +121,12 @@ export default function HomePage() {
     <div className="flex min-h-screen flex-col bg-background">
       <Navbar />
       <div className="mt-3">
+        <AnnouncementTicker
+          message="Paper submission deadline extended to 15 January 2027 — submit via the CMT portal before it closes."
+          icon={Megaphone}
+          bgClassName="bg-gradient-to-r from-red-600 via-rose-600 to-red-600"
+          textClassName="text-white"
+        />
         <AnnouncementTicker />
       </div>
       <main className="flex-1">

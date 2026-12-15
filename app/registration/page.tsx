@@ -25,8 +25,8 @@ export default function RegistrationPage() {
         <thead className="bg-primary text-white">
           <tr>
             <th rowSpan={2} className="px-4 py-3 border">Category</th>
-            <th colSpan={2} className="px-4 py-3 border">Early Bird<br /><span className="text-xs">(16 Feb &ndash; 15 Mar 2027)</span></th>
-            <th colSpan={2} className="px-4 py-3 border">Standard<br /><span className="text-xs">(From 16 Mar 2027)</span></th>
+            <th colSpan={2} className="px-4 py-3 border">Early Bird<br /><span className="text-xs">(16 Mar &ndash; 15 Apr 2027)</span></th>
+            <th colSpan={2} className="px-4 py-3 border">Standard<br /><span className="text-xs">(From 16 Apr 2027)</span></th>
           </tr>
           <tr className="bg-primary/90">
             <th className="px-4 py-2 border">IEEE Members</th>
